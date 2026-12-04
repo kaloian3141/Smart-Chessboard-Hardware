@@ -3,6 +3,20 @@
 A smart chessboard that detects piece positions with 3D Hall-effect sensors (ALS31300) under each square and streams the board state to a host application over WiFi.
 
 ## Repository structure
+```
+Smart-Chessboard-Hardware/
+├── platformio.ini          PlatformIO build configuration
+├── src/
+│   └── main.cpp            ESP32 application entry point
+├── lib/
+│   └── ALS31300/           Custom I²C driver for the ALS31300 sensor
+│       ├── library.json
+│       └── src/
+│           ├── ALS31300.h
+│           └── ALS31300.cpp
+├── include/                Shared project-wide headers
+└── test/                   Unit tests (PlatformIO native test runner)
+```
 
 
 ## Hardware overview
