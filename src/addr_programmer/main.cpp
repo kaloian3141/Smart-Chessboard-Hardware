@@ -46,9 +46,6 @@ void loop()
         return;
     }
     button_pressed = false;
-    delay(50);
-    if(digitalRead(BUTTON_PIN) != LOW) 
-        return;
     
     if(current_square_index >= 64) 
     {
