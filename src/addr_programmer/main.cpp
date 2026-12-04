@@ -12,7 +12,7 @@ volatile bool button_pressed = false;
 uint8_t current_square_index = 0;
 Preferences prefs;
 
-void IRAM_ATTR onButtonPress(void);
+void onButtonPress(void);
 
 const char* squareName(uint8_t index);
 void setup() 
